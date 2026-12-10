@@ -10,7 +10,7 @@ import os
 ENTRY = (
     "I told the printer the Q4 board deck was due in nine minutes, "
     "so it printed page one, ate page two, "
-    "and is now blinking at me like I wronged it."
+    "and is now blinking at me like I wronged it before the CFO."
 )
 
 
